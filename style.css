@@ -1,0 +1,71 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 30px;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #24292f;
+}
+
+.pesquisa {
+    margin: 20px 0;
+}
+
+input {
+    padding: 10px;
+    width: 55%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #24292f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+#resultado {
+    margin-top: 25px;
+}
+
+#resultado img {
+    width: 130px;
+    border-radius: 50%;
+}
+
+#resultado a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #0969da;
+}
+
+.estatisticas {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.estatisticas div {
+    background-color: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+}
